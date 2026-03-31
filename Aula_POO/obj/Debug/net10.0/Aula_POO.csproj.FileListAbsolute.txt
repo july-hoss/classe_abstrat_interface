@@ -1,0 +1,4 @@
+C:\Users\ALUNO\Desktop\projetoPOO\Aula_POO\obj\Debug\net10.0\Aula_POO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ALUNO\Desktop\projetoPOO\Aula_POO\obj\Debug\net10.0\Aula_POO.AssemblyInfoInputs.cache
+C:\Users\ALUNO\Desktop\projetoPOO\Aula_POO\obj\Debug\net10.0\Aula_POO.AssemblyInfo.cs
+C:\Users\ALUNO\Desktop\projetoPOO\Aula_POO\obj\Debug\net10.0\Aula_POO.csproj.CoreCompileInputs.cache
